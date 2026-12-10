@@ -1,0 +1,6 @@
+{
+  "name": "BITE LAB",
+  "description": "BITE LAB — Modern fast food & online ordering platform in Pakistan. Fresh burgers, pizzas, zinger chicken, fries, wraps, and combos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
